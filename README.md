@@ -7,13 +7,29 @@
 [![Platform](https://img.shields.io/badge/Android-8.0%20to%2017%20(API%2026--36)-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose%20%2B%20M3-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Offline](https://img.shields.io/badge/Offline-100%25%20No%20INTERNET%20Permission-0EA5E9)](#strict-offline--privacy-architecture)
-[![Latest Release](https://img.shields.io/badge/APK-v1.3.0%20(Build%205)-16A34A)](releases/DoIt-Reminder-v1.3.0-release.apk)
+[![Latest Release](https://img.shields.io/badge/APK-v1.3.0%20(Build%205)-16A34A)](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-release.apk)
 [![License](https://img.shields.io/badge/License-Apache%202.0%20%2B%20NOTICE-F59E0B)](LICENSE)
+
+<br/>
+
+[![Download Release APK](https://img.shields.io/badge/DIRECT%20DOWNLOAD-Release%20APK%20(Recommended%20%E2%80%A2%203.3%20MB)-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-release.apk)
+[![Download Debug APK](https://img.shields.io/badge/DIRECT%20DOWNLOAD-Debug%20APK%20(Testing%20%E2%80%A2%2022.9%20MB)-2563EB?style=for-the-badge&logo=android&logoColor=white)](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-debug.apk)
+
+<br/>
 
 **Created & Authored by [Vaibhav Seth](https://github.com/VaibhavSeth1)**  
 [Instagram `@_zenron_`](https://www.instagram.com/_zenron_/) · [GitHub `@VaibhavSeth1`](https://github.com/VaibhavSeth1) · [LinkedIn](https://www.linkedin.com/in/vaibhav2001seth?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [vaibhav2001seth@gmail.com](mailto:vaibhav2001seth@gmail.com)
 
 </div>
+
+---
+
+> [!IMPORTANT]
+> **1-Click Direct APK Downloads (Downloads immediately — no extra pages):**
+> - **Normal / Signed Release APK (Recommended — 3.3 MB):**  
+>   **[Direct Download `DoIt-Reminder-v1.3.0-release.apk`](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-release.apk)**
+> - **Debug APK (For Testing — 22.9 MB):**  
+>   **[Direct Download `DoIt-Reminder-v1.3.0-debug.apk`](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-debug.apk)**
 
 ---
 
@@ -25,15 +41,15 @@
 
 ## Download Prebuilt APK (`v1.3.0`)
 
-Ready-to-install APKs are included directly in the [`releases/`](releases/) directory of this repository:
+Click either link below to download the `.apk` file directly to your Android phone or PC:
 
-| Build | File | Size | Notes |
+| Build | Direct Download Link | Size | Notes |
 | --- | --- | --- | --- |
-| **Signed Release APK (Recommended)** | [`releases/DoIt-Reminder-v1.3.0-release.apk`](releases/DoIt-Reminder-v1.3.0-release.apk) | ~3.3 MB | R8-minified, APK Signature Scheme v2 signed, ready for daily use on Android 8.0–17 |
-| **Debug APK** | [`releases/DoIt-Reminder-v1.3.0-debug.apk`](releases/DoIt-Reminder-v1.3.0-debug.apk) | ~22.9 MB | Unminified debug build for testing (`com.vaibhavseth.doit.debug`) |
+| **Normal / Signed Release APK (Recommended)** | [**Download `DoIt-Reminder-v1.3.0-release.apk`**](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-release.apk) | ~3.3 MB | R8-minified, APK Signature Scheme v2 signed, ready for daily use on Android 8.0–17 |
+| **Debug APK (Testing)** | [**Download `DoIt-Reminder-v1.3.0-debug.apk`**](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-debug.apk) | ~22.9 MB | Unminified debug build for testing (`com.vaibhavseth.doit.debug`) |
 
 ### Manual Installation Guide
-1. Download [`DoIt-Reminder-v1.3.0-release.apk`](releases/DoIt-Reminder-v1.3.0-release.apk) onto your Android phone.
+1. Tap [**Download `DoIt-Reminder-v1.3.0-release.apk`**](https://github.com/VaibhavSeth1/DoIt-Reminder/releases/download/v1.3.0/DoIt-Reminder-v1.3.0-release.apk) to save it directly onto your Android phone.
 2. Open it in your **Files** app and allow **Install unknown apps** if prompted by Android Package Installer.
 3. Install and open **DoIt**.
 4. Open **Settings → Privacy & Security** inside the app to enable recommended permissions for maximum reliability on locked screens:
