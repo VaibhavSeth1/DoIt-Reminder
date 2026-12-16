@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DoIt Reminder</string>
+    <string name="launcher_name">DoIt</string>
+    <string name="app_tagline">Time is now.</string>
+    <string name="share_to_inbox_label">Save to DoIt Inbox</string>
+    <string name="widget_label">DoIt — Medium Aesthetic Card</string>
+    <string name="widget_mini_label">DoIt — Mini Cute Pill</string>
+    <string name="widget_custom_label">DoIt — Custom Aesthetic Widget</string>
+    <string name="tile_quick_capture_label">DoIt Quick Add</string>
+    <string name="about_description">A personal project designed to make everyday life more organized. Built with simplicity, privacy, and productivity in mind.</string>
+</resources>

@@ -1,0 +1,26 @@
+package com.vaibhavseth.doit.data.local.entity
+
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "checklist_items",
+    foreignKeys = [
+        ForeignKey(
+            entity = ReminderEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["reminderId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("reminderId")]
+)
+data class ChecklistItemEntity(
+    @PrimaryKey val id: String,
+    val reminderId: String,
+    val text: String,
+    val isCompleted: Boolean = false,
+    val sortOrder: Int = 0
+)
